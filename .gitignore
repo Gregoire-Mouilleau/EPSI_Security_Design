@@ -1,0 +1,14 @@
+# Ne pas versionner les fichiers sensibles du projet audité
+beaver-backend/src/main/resources/application.properties
+
+# Fichiers de compilation
+beaver-backend/target/
+beaver-backend/.mvn/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log

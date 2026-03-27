@@ -1,0 +1,3 @@
+[submodule "beaver-backend"]
+	path = beaver-backend
+	url = https://github.com/rudolphattisso/beaver-backend.git
